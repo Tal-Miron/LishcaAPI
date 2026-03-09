@@ -31,7 +31,7 @@ class ContactService:
         
         Args:
             email_addresses: Set of email addresses to search for
-            upn: User Principal Name for filtering ignored addresses
+            upn: User private number for filtering ignored addresses
             
         Returns:
             Dictionary with saved and gul contact lists
